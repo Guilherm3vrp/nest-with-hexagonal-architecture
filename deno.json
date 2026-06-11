@@ -1,0 +1,30 @@
+{
+  "nodeModulesDir": "auto",
+  "unstable": ["sloppy-imports", "detect-cjs"],
+  "tasks": {
+    "dev": "deno serve -A --watch --check --port 3000 src/server.deno.ts"
+  },
+  "imports": {
+    "src/": "./src/",
+    "@database/": "./src/database/",
+    "@commons/": "./src/commons/",
+
+    "@controllers": "./src/imports/controllers.ts",
+    "@dtos": "./src/imports/dtos.ts",
+    "@entities": "./src/imports/entities.ts",
+    "@factories": "./src/imports/factories.ts",
+    "@interfaces": "./src/imports/interfaces.ts",
+    "@mappers": "./src/imports/mappers.ts",
+    "@models": "./src/imports/models.ts",
+    "@modules": "./src/imports/modules.ts",
+    "@repositories": "./src/imports/repositories.ts",
+    "@repositories.impl": "./src/imports/repositories.impl.ts",
+    "@services": "./src/imports/services.ts",
+    "@use-cases": "./src/imports/use-cases.ts",
+    "@guards": "./src/imports/guards.ts",
+    "@enums": "./src/imports/enums.ts",
+    "@contracts": "./src/imports/contracts.ts",
+    "@builders": "./src/imports/builders.ts",
+    "@decorators": "./src/imports/decorators.ts"
+  }
+}

@@ -1,0 +1,9 @@
+#!/bin/sh
+
+echo "Executando lint-staged..."
+npx lint-staged
+echo "Lint-staged executado!"
+
+echo "Adicionando arquivos..."
+git add -A
+echo "Arquivos adicionados!"

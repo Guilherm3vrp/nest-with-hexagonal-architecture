@@ -1,0 +1,6 @@
+dist/
+node_modules/
+pnpm-lock.yaml
+deno.lock
+yarn.lock
+.env*

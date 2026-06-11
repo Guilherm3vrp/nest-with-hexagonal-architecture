@@ -1,0 +1,12 @@
+services:
+  api-prd:
+    image: 'project-api-prd:latest'
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: project-api-prd
+    ports:
+      - '${PORT}:${PORT}'
+    env_file:
+      - .env
+    restart: unless-stopped
